@@ -1,0 +1,1 @@
+cmd_drivers/net/wireless/uwe5622/built-in.a := echo >/dev/null; rm -f drivers/net/wireless/uwe5622/built-in.a; /home/kuro/LubanCat_SDK/prebuilts/gcc/linux-x86/aarch64/gcc-arm-10.3-2021.07-x86_64-aarch64-none-linux-gnu/bin/aarch64-none-linux-gnu-ar cDPrST drivers/net/wireless/uwe5622/built-in.a drivers/net/wireless/uwe5622/unisocwcn/built-in.a

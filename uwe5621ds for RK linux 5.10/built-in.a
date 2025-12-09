@@ -1,0 +1,50 @@
+!<thin>
+//                                              724       `
+unisocwcn/wcn_bus.o/
+unisocwcn/platform/wcn_boot.o/
+unisocwcn/platform/wcn_dump.o/
+unisocwcn/platform/bufring.o/
+unisocwcn/platform/wcn_txrx.o/
+unisocwcn/platform/wcn_op.o/
+unisocwcn/platform/wcn_parn_parser.o/
+unisocwcn/platform/rdc_debug.o/
+unisocwcn/platform/wcn_log.o/
+unisocwcn/platform/wcn_misc.o/
+unisocwcn/platform/wcn_procfs.o/
+unisocwcn/platform/loopcheck.o/
+unisocwcn/platform/wcn_swd_dp.o/
+unisocwcn/sdio/sdiohal_main.o/
+unisocwcn/sdio/sdiohal_common.o/
+unisocwcn/sdio/sdiohal_tx.o/
+unisocwcn/sdio/sdiohal_rx.o/
+unisocwcn/sdio/sdio_v3.o/
+unisocwcn/sdio/sdiohal_ctl.o/
+unisocwcn/sleep/sdio_int.o/
+unisocwcn/sleep/slp_mgr.o/
+unisocwcn/sleep/slp_sdio.o/
+unisocwcn/sleep/slp_test.o/
+unisocwcn/platform/mem_pd_mgr.o/
+/0              0           0     0     644     15416     `
+/21             0           0     0     644     92936     `
+/52             0           0     0     644     37600     `
+/83             0           0     0     644     12704     `
+/113            0           0     0     644     12304     `
+/144            0           0     0     644     6232      `
+/173            0           0     0     644     6184      `
+/211            0           0     0     644     18936     `
+/243            0           0     0     644     15064     `
+/273            0           0     0     644     5800      `
+/304            0           0     0     644     33280     `
+/337            0           0     0     644     8464      `
+/369            0           0     0     644     11896     `
+/402            0           0     0     644     54752     `
+/433            0           0     0     644     40144     `
+/466            0           0     0     644     6136      `
+/495            0           0     0     644     9800      `
+/524            0           0     0     644     9040      `
+/550            0           0     0     644     31232     `
+/580            0           0     0     644     15888     `
+/608            0           0     0     644     9768      `
+/635            0           0     0     644     3528      `
+/663            0           0     0     644     3176      `
+/691            0           0     0     644     22696     `
